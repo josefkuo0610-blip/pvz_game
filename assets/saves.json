@@ -1,0 +1,50 @@
+{
+    "admin": {
+        "password": "adminpass",
+        "highest_unlocked_level": 12,
+        "coin_num": 9999,
+        "sun_upgrade_lvl": 3,
+        "is_pea_awakened": true,
+        "is_sun_awakened": true,
+        "is_nut_awakened": true,
+        "is_snow_awakened": true,
+        "nano_energy": 2000,
+        "tower_floor": 5,
+        "active_skins": [
+            "CYBER_PEA",
+            "NEON_SUN",
+            "QUANTUM_NUT"
+        ],
+        "equipped_title": "時空主宰",
+        "unlocked_titles": [
+            "菜鳥園丁",
+            "奈米先鋒",
+            "霓虹大師",
+            "鋼鐵防線",
+            "時空主宰"
+        ],
+        "is_admin": true
+    },
+    "Josef0610": {
+        "password": "josef0610",
+        "highest_unlocked_level": 1,
+        "coin_num": 0,
+        "sun_upgrade_lvl": 0,
+        "is_pea_awakened": true,
+        "is_sun_awakened": true,
+        "is_nut_awakened": true,
+        "is_snow_awakened": true,
+        "nano_energy": 0,
+        "tower_floor": 1,
+        "active_skins": [
+            "QUANTUM_NUT",
+            "NEON_SUN",
+            "CYBER_PEA"
+        ],
+        "equipped_title": "菜鳥園丁",
+        "unlocked_titles": [
+            "菜鳥園丁"
+        ],
+        "is_admin": false
+    }
+}
