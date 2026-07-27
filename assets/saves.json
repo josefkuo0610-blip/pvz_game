@@ -25,7 +25,7 @@
         ],
         "is_admin": true
     },
-    "Josef0610": {
+    "Josef060": {
         "password": "josef0610",
         "highest_unlocked_level": 1,
         "coin_num": 0,
@@ -37,9 +37,9 @@
         "nano_energy": 0,
         "tower_floor": 1,
         "active_skins": [
-            "QUANTUM_NUT",
             "NEON_SUN",
-            "CYBER_PEA"
+            "CYBER_PEA",
+            "QUANTUM_NUT"
         ],
         "equipped_title": "菜鳥園丁",
         "unlocked_titles": [
