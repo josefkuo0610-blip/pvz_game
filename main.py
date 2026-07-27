@@ -270,7 +270,7 @@ load_all_saves()
 pygame.mixer.init()
 shoot_sound = eat_sound = coin_sound = boom_sound = None
 try:
-    pygame.mixer.music.load('bgm.mp3')
+    pygame.mixer.music.load('bgm.ogg')
     pygame.mixer.music.play(-1)
     pygame.mixer.music.set_volume(0.3)
 except: pass
